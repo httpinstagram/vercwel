@@ -1,0 +1,12 @@
+{
+  "name": "vercel-smtp-email-sender",
+  "version": "1.0.0",
+  "description": "Secure SMTP email sender using Vercel Serverless Function (Node.js) and Nodemailer.",
+  "main": "api/send-email.js",
+  "scripts": {
+    "start": "echo 'This project uses Vercel Serverless and static hosting. Deploy directly to Vercel.'"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}
